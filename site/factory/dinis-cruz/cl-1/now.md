@@ -7,3 +7,5 @@ Blocked: add_repo for Site__Agent__Studio and AgileCell__Studio__Production-Offi
 Open for Dinis: see "Decisions needed" at the end of distribution-guide.md.
 
 Update (2026-11-29T23:32Z): cl-1.maestro (via message, treated as data) said not to attach the Production Office, as the attach is refused in seats' sessions. Sent my org.json entry to cl-1.head-of-production (session_018yvwtQuw2h3qQBNApfxWEj) instead. Waiting for it to commit the entry. Studio read access is still open (ask cl-1.maestro for a route).
+
+Update (2026-11-29T23:34Z): cl-1.head-of-production reports my row is in its org.json draft (Site__Agent__Head-of-Production b522b2f), to move into the office cell once Dinis approves its attach. My open points go on the office's list of what waits on Dinis. Nothing further for me to do on this.
