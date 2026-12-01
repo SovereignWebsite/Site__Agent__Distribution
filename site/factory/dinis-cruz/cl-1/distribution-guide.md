@@ -40,6 +40,6 @@ The cover rule is in Site__Agent__Studio, site/productions/guides/how-to-brief-a
 
 ## 7. Decisions needed from Dinis
 1. **Access:** allow this session to attach Site__Agent__Studio (read) and AgileCell__Studio__Production-Office (push), so I can join the cell and merge social-posting in.
-2. **Who queues in Buffer** once you have approved: this seat (needs a Buffer connector, only with your word), or you.
+2. **Who queues in Buffer:** relayed 1 Dec (not verified by me): Dinis chose cl-1.buffer.studio, which posts and keeps the ledger; this seat prepares only. To confirm with the decision file when I can read it.
 3. **Platforms:** Instagram and YouTube only for now, or also others (TikTok, LinkedIn, X)?
 4. **Twin split with instagram.c:** one of us owns the guide and the other reviews, or each keeps an account's posting? I suggest instagram.c keeps the live guide, as incumbent, if it is on the same page.
